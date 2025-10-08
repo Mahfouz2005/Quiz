@@ -1,0 +1,56 @@
+.col{
+    margin: 2px;
+    min-height: 300px;
+
+}
+.col1{
+    background-color: aliceblue;
+}
+.col2{
+    background-color: yellowgreen;
+}
+.col3{
+    background-color: yellowgreen;
+}
+.col4{
+    background-color: green;
+}
+.col5{
+    background-color: grey;
+}
+.col6{
+    background-color:greenyellow;
+}
+.col7{
+    background-color: red;
+}
+.col8{
+    background-color: rebeccapurple;
+}
+.col9{
+    background-color: turquoise;
+}
+.col10{
+    background-color:blue;
+}
+.col11{
+    background-color:orange;
+}
+.col12{
+    background-color:chocolate;
+}
+.gauche{
+    background:green;
+    min-height: 100px;
+    margin:2px;
+}
+.milieux{
+    background:yellow;
+    min-height: 100px;
+    margin:2px;
+}
+.droite{
+    background:red;
+    min-height: 100px;
+    margin:2px;
+}
